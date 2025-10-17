@@ -1,0 +1,5 @@
+name: CasinoPlugin
+version: '${version}'
+main: pl.adeks.casinoplugin.basic.CasinoPlugin
+api-version: '1.20'
+depend: [Vault, Essentials, ProtocolLib]
